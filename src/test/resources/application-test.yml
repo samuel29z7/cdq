@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      repositories:
+        enabled: false
+
+logging:
+  level:
+    org.mongodb.driver: OFF
